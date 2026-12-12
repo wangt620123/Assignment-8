@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experimental Clock · CC Lab Portfolio</title>
+  <link rel="stylesheet" href="../style.css">
+	<script src="https://cdn.jsdelivr.net/npm/p5@1/lib/p5.min.js"></script>
+<script src="../sketches/clock/sketch.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-mark" href="../index.html">TAOTAO <span>/ CC LAB</span></a>
+    <nav aria-label="Main navigation">
+        <a href="../index.html">Explore</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects" aria-current="page">Projects</a>
+        <a href="../index.html#reflection">Reflection</a>
+    </nav>
+  </header>
+  <main class="detail-page">
+    <a class="text-link" href="../index.html#projects">All projects</a>
+    <p class="eyebrow project-number">CC LAB / 03</p>
+    <h1 class="display-title">Experimental Clock</h1>
+    <div class="art-mount"><span class="art-images"><img src="../images/experimental-clock.webp" alt="Clock result: You thought it was 10 seconds. It was actually 6.59 seconds."></span></div>
+    <section class="wall-label"><h2>About this project</h2><p>I made a clock that compares how much time I think has passed with how much time actually has. The first click starts an invisible timer; the second stops it and shows the elapsed time to two decimal places.</p><p>I kept clicking too early. In the result above, what felt like 10 seconds was only 6.59. It made me notice how quickly I rush when I’m trying to keep track of time.</p><details><summary>Pseudocode &amp; process</summary><pre>Set up a 600 × 600 canvas. Show “Click to start.”
+On the first click, save millis() as the start time.
+Switch to the timing screen and hide the clock.
+On the second click, subtract start time from millis().
+Divide by 1000 to get seconds. Show the result.</pre><p>I learned how to save a starting time with millis() and use it to measure the gap between two clicks.</p></details>
+    </section>
+    <section class="live-sketch">
+      <h2>Try the sketch</h2>
+      <div id="sketch-holder"></div>
+      <a class="text-link" href="https://oppr.org/s/UlzNbhdA">Open sketch in OpenProcessing</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>Taotao · Critical Computation Lab</span>
+    <a href="../index.html">Back to the gallery</a>
+  </footer>
+</body>
+</html>
